@@ -256,9 +256,9 @@ flowchart TB
   Models --> DB
   C_ORDER --> FS
 ```
-# ⚙️ Implementación en Laravel
+# Implementación en Laravel
 
-## 📌 Arquitecto del proyecto
+## Arquitecto del proyecto
 Un integrante del equipo asume el rol de **arquitecto**, responsable de:
 - Crear y configurar el repositorio en GitHub.
 - Montar el proyecto en **Laravel 12.x**.
@@ -270,7 +270,7 @@ Repositorio oficial: [EventPass – GitHub](https://github.com/Camiloesoto/Event
 
 ---
 
-## 🚀 Pasos realizados por el arquitecto
+## Pasos realizados por el arquitecto
 
 1. **Creación del repositorio**
    - Se creó un repositorio público en GitHub.
@@ -291,7 +291,7 @@ Repositorio oficial: [EventPass – GitHub](https://github.com/Camiloesoto/Event
 
 ---
 
-## 🖥️ Secciones de la aplicación
+## Secciones de la aplicación
 
 - **Sección Usuario final (`/`)**
   - Vista pública donde se pueden explorar eventos, ver detalles, “comprar” tickets (sandbox).
@@ -304,7 +304,7 @@ Repositorio oficial: [EventPass – GitHub](https://github.com/Camiloesoto/Event
 
 ---
 
-## 🔑 Login y autenticación
+## Login y autenticación
 - Se implementó el sistema de **login de Laravel Breeze**.
 - Control de acceso:
   - Usuarios → sección pública.
@@ -312,7 +312,7 @@ Repositorio oficial: [EventPass – GitHub](https://github.com/Camiloesoto/Event
 
 ---
 
-## 🌟 Funcionalidades interesantes
+## Funcionalidades interesantes
 Además de los CRUD, se implementaron 4 funcionalidades extra:
 1. Búsqueda de eventos por nombre.  
 2. Top 3 eventos más vendidos.  
@@ -323,7 +323,7 @@ Además de los CRUD, se implementaron 4 funcionalidades extra:
 
 ---
 
-## 📂 Buenas prácticas aplicadas
+## Buenas prácticas aplicadas
 - Principios **DRY** y **ETC** (Pragmatic Programmer).
 - Código estandarizado con **Laravel Pint**.
 - Traducción en `resources/lang/` para permitir internacionalización.
@@ -333,7 +333,7 @@ Además de los CRUD, se implementaron 4 funcionalidades extra:
 
 ---
 
-## 📜 Entrega final
+## Entrega final
 - **Repositorio GitHub**: [https://github.com/Camiloesoto/EventPass](https://github.com/Camiloesoto/EventPass)  
 - **Instancia de despliegue**: se actualizará cuando se configure en **AWS**.  
 - Se recomienda acceder a `/` para la vista de usuario y `/admin` para el panel administrativo.
