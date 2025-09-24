@@ -256,3 +256,84 @@ flowchart TB
   Models --> DB
   C_ORDER --> FS
 ```
+# ⚙️ Implementación en Laravel
+
+## 📌 Arquitecto del proyecto
+Un integrante del equipo asume el rol de **arquitecto**, responsable de:
+- Crear y configurar el repositorio en GitHub.
+- Montar el proyecto en **Laravel 12.x**.
+- Definir reglas de estilo y programación (documentadas en la wiki).
+- Revisar los commits y PRs de los compañeros.
+- Revertir versiones en caso de que no se cumplan las reglas.
+
+Repositorio oficial: [EventPass – GitHub](https://github.com/Camiloesoto/EventPass)
+
+---
+
+## 🚀 Pasos realizados por el arquitecto
+
+1. **Creación del repositorio**
+   - Se creó un repositorio público en GitHub.
+   - Se clonó localmente y se instaló un proyecto en Laravel 12.
+
+2. **Configuración del proyecto**
+   - Base de datos configurada en **MySQL**.
+   - Uso de **migrations** para registrar cambios de esquema.
+   - Se añadieron datos ficticios y un archivo `.sql` exportado al repo para facilidad de la entrega.
+
+3. **Distribución de clases**
+   - El arquitecto asignó las clases del UML entre los miembros del equipo.
+   - Cada integrante se encargó de implementar sus modelos, controladores y vistas correspondientes.
+
+4. **Control de calidad**
+   - El arquitecto revisó cada commit y push.
+   - Si un cambio incumplía las reglas de estilo o programación, se pedía corrección y se documentaba en la wiki.
+
+---
+
+## 🖥️ Secciones de la aplicación
+
+- **Sección Usuario final (`/`)**
+  - Vista pública donde se pueden explorar eventos, ver detalles, “comprar” tickets (sandbox).
+  - Funcionalidades implementadas: búsqueda, lista de espera, compra simulada, descarga de tickets en PDF.
+
+- **Sección Administrador (`/admin/*`)**
+  - Solo accesible para usuarios con rol de administrador.
+  - Incluye CRUD completos de **2 clases** (Eventos y Tipos de Ticket).
+  - Panel de administración independiente con vistas y controladores propios.
+
+---
+
+## 🔑 Login y autenticación
+- Se implementó el sistema de **login de Laravel Breeze**.
+- Control de acceso:
+  - Usuarios → sección pública.
+  - Administradores → sección `/admin`.
+
+---
+
+## 🌟 Funcionalidades interesantes
+Además de los CRUD, se implementaron 4 funcionalidades extra:
+1. Búsqueda de eventos por nombre.  
+2. Top 3 eventos más vendidos.  
+3. Generación de PDF de tickets.  
+4. Lista de espera y notificación.  
+
+(Explicadas en detalle en la página **Funcionalidades interesantes** de la wiki).
+
+---
+
+## 📂 Buenas prácticas aplicadas
+- Principios **DRY** y **ETC** (Pragmatic Programmer).
+- Código estandarizado con **Laravel Pint**.
+- Traducción en `resources/lang/` para permitir internacionalización.
+- Información del autor documentada en cada archivo.
+- Código estructurado en **controladores delgados, modelos con lógica y vistas Blade**.
+- Uso de **Jobs** para tareas pesadas (generación de PDF, QR y notificaciones).
+
+---
+
+## 📜 Entrega final
+- **Repositorio GitHub**: [https://github.com/Camiloesoto/EventPass](https://github.com/Camiloesoto/EventPass)  
+- **Instancia de despliegue**: se actualizará cuando se configure en **AWS**.  
+- Se recomienda acceder a `/` para la vista de usuario y `/admin` para el panel administrativo.
