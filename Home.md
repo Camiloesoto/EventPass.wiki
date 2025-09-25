@@ -17,8 +17,3 @@ Aplicación web en **Laravel/PHP/MySQL** que permite:
 
 **Páginas del Wiki:**
 - [Entregable](Entregable)  
-- [Guía de estilo](Guía-de-estilo)  
-- [Reglas de programación](Reglas-de-programacion)  
-- [Funcionalidades interesantes](Funcionalidades-interesantes)  
-- [Pantallazos](Pantallazos)
-
