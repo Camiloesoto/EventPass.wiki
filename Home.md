@@ -13,7 +13,7 @@ Aplicación web en **Laravel/PHP/MySQL** que permite:
 - **Administrador (`/admin/*`)**: CRUDs de eventos y tipos de ticket, dashboard, reportes.
 
 **Integrantes:**  
-- [Nombres de los miembros]
+- Camilo Soto y David Curelop
 
 **Páginas del Wiki:**
 - [Entregable](Entregable)  
